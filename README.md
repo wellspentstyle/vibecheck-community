@@ -8,7 +8,7 @@ This is the community repo for **Vibecheck**, the VS Code extension that deliver
 
 Search for **Vibecheck** in the VS Code Marketplace, or install it directly:
 
-👉 [Vibecheck on the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=wellspentstyle.vibecheck)
+👉 [Vibecheck on the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=letsvibecheck.vibecheck)
 
 ## Community
 
